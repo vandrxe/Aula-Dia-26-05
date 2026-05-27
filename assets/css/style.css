@@ -17,10 +17,6 @@
     --secondary-accent-color: #EAC435;
     --txt-color: #fff;
     --dark-bckg-txt-color: #fff;
-    --black: #000;
-
-    /* Padding */
-
 }
 
 /* Header */
@@ -212,7 +208,7 @@ header {
     border: none;
     padding: .5rem .5rem;
     border-radius: .5rem;
-    color: var(--black);
+    color: var(--secondary-color);
 }
 
 .form-div button {
